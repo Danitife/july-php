@@ -45,7 +45,9 @@ $users = mysqli_fetch_all($result, MYSQLI_ASSOC);
                     <td><?php echo $user['dob'] ?></td>
                     <td>
                         <button>View User</button>
-                        <button>Update User</button>
+                        <form action="../functions/modifyUsers.php?id=<?php echo $user['id'] ?>" method="post">
+                            <button name="updateUser">Update User</button>
+                        </form>
                         <form action="../functions/modifyUsers.php?id=<?php echo $user['id'] ?>" method="post">
                             <button name="delUser">Del User</button>
                         </form>
